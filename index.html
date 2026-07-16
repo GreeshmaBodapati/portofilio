@@ -1,77 +1,264 @@
-<doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport"
-content="width=device-width,
-initial-scale=1.0">
-<title>my presonal website</title>
-<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeshma Bodapati | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4CAF50, #2E8B57);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        nav {
+            background-color: #222;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #4CAF50;
+        }
+
+        section {
+            width: 85%;
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2E8B57;
+            margin-bottom: 15px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills span {
+            background: #4CAF50;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-left: 5px solid #4CAF50;
+            background: #f8f8f8;
+        }
+
+        footer {
+            text-align: center;
+            background: #222;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: white;
+            color: #2E8B57;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #f1f1f1;
+        }
+    </style>
 </head>
+
 <body>
-<header>
-<h1>Welcome To My Personal Website</h1>
+
+<header id="home">
+    <h1>Greeshma Bodapati</h1>
+  <p>MCA Student | Aspiring Python Developer | Machine Learning Enthusiast | Web Developer</p>
+    <a href="#contact" class="btn">Contact Me</a>
 </header>
+
 <nav>
 <ul>
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About Me</a></li>
-<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#community">Community</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
 </nav>
-<section id="portfolio">
-<h2>Home</h2>
-<p>welcome to my website!</p>
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+    Hello! I'm <strong>Greeshma Bodapati</strong>, an MCA student with a strong interest in
+    Python programming, Machine Learning, and Web Development. I enjoy building practical
+    applications that solve real-world problems and continuously enhance my technical skills
+    through hands-on projects, internships, and continuous learning. I am seeking an
+    opportunity to contribute my skills while growing as a software developer.
+</p>
 </section>
-<section id="portfolio">
-<h2>About me</h2>
-<p>Hello!Myself GreeshmaBodapati,I'm currently learning web Developnment</p>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Python</span>
+    <span>C</span>
+    <span>Machine Learning</span>
+    <span>Pandas</span>
+    <span>NumPy</span>
+    <span>Scikit-learn</span>
+</div>
 </section>
-<section id="portfolio">
-<h2>Contact</h2>
-<p>Email:bodapatigreeshma04@gmail.com</p>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Heart Disease Prediction Using Machine Learning</h3>
+
+        <p><strong>Technologies:</strong> Python, Pandas, NumPy, Scikit-learn, Matplotlib</p>
+
+        <ul>
+            <li>Developed a heart disease prediction model using multiple machine learning algorithms.</li>
+            <li>Performed data preprocessing, feature selection, and model evaluation.</li>
+            <li>Compared various classification models to identify the best-performing algorithm.</li>
+        </ul>
+    </div>
+
+    <div class="project">
+        <h3>Student Performance Prediction Using Machine Learning</h3>
+
+        <p><strong>Technologies:</strong> Python, Pandas, NumPy, Scikit-learn, Matplotlib, Joblib</p>
+
+        <ul>
+            <li>Built a Linear Regression model to predict students' academic performance.</li>
+            <li>Performed data preprocessing, visualization, and model evaluation.</li>
+            <li>Saved the trained model using Joblib for future predictions.</li>
+        </ul>
+    </div>
+
+    <div class="project">
+        <h3>Laboratory Inventory Management System</h3>
+
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Local Storage</p>
+
+        <ul>
+            <li>Developed a web-based inventory management system for laboratory equipment.</li>
+            <li>Implemented inventory tracking, issue/return management, and maintenance records.</li>
+            <li>Designed a responsive and user-friendly interface using HTML, CSS, and JavaScript.</li>
+        </ul>
+    </div>
 </section>
-<section id="portfolio">
-<h2>Skills</h2>
-<p>Here are some of the skills I'm currently learning </p>
-<ul>
-<li>HTML</li>
-<li>CSS</li>
-<li>JavaScript</li>
+
+<section id="experience">
+
+    <h2>Experience</h2>
+
+    <div class="project">
+
+        <h3>Web Designing Intern – Data Valley</h3>
+
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+
+        <ul>
+            <li>Developed responsive web pages using HTML, CSS, and JavaScript.</li>
+            <li>Improved website usability through responsive design and cross-browser compatibility.</li>
+            <li>Gained practical experience in front-end web development.</li>
+
+        </ul>
+
+    </div>
+
+</section>
+<section id="community">
+
+    <h2>Community Service</h2>
+
+    <div class="project">
+
+        <h3>Yoga Awareness Program</h3>
+
+        <ul>
+            <li>Organized and participated in a Yoga Awareness Program to promote health and wellness.</li>
+
+            <li>Assisted in planning community outreach activities and awareness sessions.</li>
+
+            <li>Strengthened teamwork, communication, and leadership skills through community engagement.</li>
+
+        </ul>
+    </div>
+</section>
+    <section id="contact">
+    <h2>Contact Me</h2>
+    <p><strong>Email:</strong> bodapatigreeshma04@gmail.com</p>
+    <p><strong>Location:</strong> Andhra Pradesh, India</p>
+    <p><strong>LinkedIn:</strong>
+        <a href="https://www.linkedin.com/in/greeshma-bodapati-bb0037316" target="_blank">
+            linkedin.com/in/greeshma-bodapati-bb0037316
+        </a>
+    </p>
+    <p><strong>GitHub:</strong>
+        <a href="https://github.com/GreeshmaBodapati" target="_blank">
+            github.com/GreeshmaBodapati
+        </a>
+    </p>
 </section>
 </body>
 </html>
-<style>
-body{
-font;family:arial,sans-serif;
-margin:0;
-text-align:center;
-padding:10px 0;
-}
-nav{
-background-color:pink;
-text-align:center;
-}
-nav ul
-{
-list-style-type:none;
-padding:0;
-}
-nav ul li
-{
-display:inline;
-margin:0 10px;
-}
-a{
-color:white;
-text-decoration:none;
-}
-section
-{
-padding:20px;
-margin:20px;
-background-color:#f9f9f9;
-border:1px soild#ddd;
-}
-
